@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/.venv/
+.venv/
+
+# Local data and env
+backend/cryptosim.db
+backend/*.db
+*.log
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

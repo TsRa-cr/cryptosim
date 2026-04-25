@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg: #080b10;
+  --surface: #111722;
+  --surface-soft: #16202d;
+  --surface-strong: #0b1017;
+  --text: #eef4f8;
+  --muted: #96a3b5;
+  --muted-soft: #64748b;
+  --border: #263244;
+  --positive: #31d7a1;
+  --negative: #ff6868;
+  --warning: #f5b64a;
+  --accent: #31d7a1;
+  background: var(--bg);
+  color: var(--text);
+}
+
+:root.light {
+  color-scheme: light;
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --surface-soft: #eef2f7;
+  --surface-strong: #f9fafc;
+  --text: #111827;
+  --muted: #5f6b7a;
+  --muted-soft: #7b8794;
+  --border: #d9e0ea;
+  --positive: #087f5b;
+  --negative: #d92d20;
+  --warning: #b76e00;
+  --accent: #0f9f7a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.safe-bottom {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.safe-top {
+  padding-top: max(1rem, env(safe-area-inset-top));
+}
+
+.number-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-ink {
+  background-color: var(--bg) !important;
+}
+
+.bg-panel {
+  background-color: var(--surface) !important;
+}
+
+.bg-panelSoft,
+.bg-\[\#0b1017\]\/95 {
+  background-color: color-mix(in srgb, var(--surface-soft) 95%, transparent) !important;
+}
+
+.border-line,
+.border-line\/50 {
+  border-color: var(--border) !important;
+}
+
+.text-white,
+.text-slate-100,
+.text-slate-200 {
+  color: var(--text) !important;
+}
+
+.text-slate-300,
+.text-slate-400 {
+  color: var(--muted) !important;
+}
+
+.text-slate-500 {
+  color: var(--muted-soft) !important;
+}
+
+.text-mint {
+  color: var(--positive) !important;
+}
+
+.bg-mint {
+  background-color: var(--positive) !important;
+}
+
+.border-mint,
+.border-mint\/30,
+.border-mint\/35 {
+  border-color: color-mix(in srgb, var(--positive) 55%, transparent) !important;
+}
+
+.text-danger {
+  color: var(--negative) !important;
+}
+
+.bg-danger {
+  background-color: var(--negative) !important;
+}
+
+.border-danger\/35,
+.border-danger\/40 {
+  border-color: color-mix(in srgb, var(--negative) 45%, transparent) !important;
+}
+
+.text-amber {
+  color: var(--warning) !important;
+}
+
+.border-amber\/35,
+.border-amber\/40,
+.border-amber\/50 {
+  border-color: color-mix(in srgb, var(--warning) 45%, transparent) !important;
+}
+
+.light input,
+.light select,
+.light button {
+  color-scheme: light;
+}
